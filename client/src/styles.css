@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.nav-item {
+  align-items: center;
+  border-radius: 6px;
+  display: flex;
+  gap: 10px;
+  padding: 12px;
+  text-align: left;
+  width: 100%;
+}
+
+.icon-btn {
+  align-items: center;
+  border-radius: 6px;
+  display: inline-flex;
+  justify-content: center;
+  min-height: 40px;
+  min-width: 40px;
+}
+
+.tag {
+  background: #EAF8F0;
+  border-radius: 999px;
+  color: #157347;
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 10px;
+}
+
+.chat-bubble {
+  background: #F1F5F9;
+  border-radius: 8px;
+  color: #17202A;
+  line-height: 1.6;
+  padding: 16px;
+}
